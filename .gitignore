@@ -1,5 +1,2 @@
-
-vendor
-mail.php
-composer.json
-composer.lock
+.DS_Store
+Thumbs.db

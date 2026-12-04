@@ -1,0 +1,27 @@
+/* Executive Slate Theme Tokens */
+:root,
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #1d4ed8;
+  --pill-bg: #eff6ff;
+  --pill-text: #1e40af;
+  --ring-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  --card-shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #11192e;
+  --border: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --pill-bg: rgba(56, 189, 248, 0.12);
+  --pill-text: #7dd3fc;
+  --ring-shadow: 0 2px 6px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --card-shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
